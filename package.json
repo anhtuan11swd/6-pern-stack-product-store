@@ -5,7 +5,9 @@
   "main": "backend/src/server.js",
   "scripts": {
     "predev": "npx kill-port 3000",
+    "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend",
     "dev": "nodemon backend/src/server.js",
+    "start": "node backend/src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

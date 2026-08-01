@@ -16,10 +16,10 @@ export const aj = arcjet({
       mode: "LIVE",
     }),
     tokenBucket({
-      capacity: 50,
-      interval: 60,
+      capacity: 20,
+      interval: 5,
       mode: "LIVE",
-      refillRate: 20,
+      refillRate: 30,
     }),
   ],
 });

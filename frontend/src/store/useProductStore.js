@@ -2,7 +2,8 @@ import axios from "axios";
 import toast from "react-hot-toast";
 import { create } from "zustand";
 
-const BASE_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3000";
+const BASE_URL =
+  import.meta.env.MODE === "development" ? "http://localhost:3000" : "";
 
 const getErrorMessage = (error) =>
   error.response?.status === 429
